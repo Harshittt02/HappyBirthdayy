@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Our Beautiful Memories ✨</title>
+    <title>aaja any story sunau meri item ✨</title>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@300;400;500;600&display=swap');
 
@@ -17,8 +17,8 @@
         body {
             min-height: 100vh;
             background: linear-gradient(135deg,
-                    #ffd1dc 0%,
-                    #e6e6fa 25%,
+                    #e22a55 0%,
+                    #2a2af4 25%,
                     #ffefd5 50%,
                     #e6e6fa 75%,
                     #ffd1dc 100%);
@@ -118,7 +118,7 @@
         .heart {
             position: absolute;
             font-size: 1.5rem;
-            color: rgba(255, 105, 180, 0.6);
+            color: rgba(215, 24, 27, 0.6);
             animation: floatHeart var(--float-duration, 6s) ease-in-out infinite;
             animation-delay: var(--delay, 0s);
         }
@@ -150,11 +150,19 @@
         }
 
         .welcome p {
-            font-size: 1.2rem;
-            max-width: 600px;
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.4rem;
+            max-width: 700px;
             margin: 1.5rem auto;
             line-height: 1.6;
             animation: fadeIn 2s ease 0.5s both;
+        }
+
+        .editing {
+            outline: 2px dashed rgba(255,105,180,0.8);
+            padding: 0.2rem;
+            border-radius: 4px;
+            transition: outline 0.12s ease-in-out;
         }
 
         /* Enhanced Memory Cards */
@@ -371,39 +379,81 @@
     </div>
 
     <section class="welcome">
-        <h1>Our Beautiful Moments Together</h1>
-        <p>Every moment spent with you has been magical. Let's cherish these precious memories ...</p>
+        <div class="welcome-controls" style="margin-bottom:1rem;">
+        </div>
+        <h1 id="title" contenteditable="false">ANANYA PUROHIT TATTOO STORY</h1>
+        <p id="subtitle" contenteditable="false">no kaam isliye doing this ud mat</p>
     </section>
 
     <div class="memory-container">
         <div class="memory-card">
-            <img src="./d1.jpg" alt="First Date" class="memory-img">
-            <div class="memory-date">Her Smile Says It All</div>
-            <div class="memory-caption">You’re truly one of the sweetest girls I know, and I feel lucky to have a sis
-                like you.❤️</div>
+            <img src="./images/tattoo5.jpeg" alt="First Date" class="memory-img">
+            <div class="memory-date">first tattoooo yayayay</div>
+            <div class="memory-caption">nahi nahi random todi kisi ne dare dia tha 3 saal ho gaye juth hi nahi juth raha kahi teri ye aadat PERMANENT toh nahi? like usss change to Random chorre k text k reply ka natizza aaj tak dono ko bhukhtna pad raha hai bc. but thik hai i still like this tattoo more than new one. Jab tak tera tattoo tere hath hai tabtak mera hath tere sath hai... be nice to that tattoo also i know u like new one but old is og uk...</div>
         </div>
         <div class="memory-card">
-            <img src="./d2.jpg" alt="Beach Day" class="memory-img">
-            <div class="memory-date">Together Vibes</div>
-            <div class="memory-caption">May your journey ahead be filled with happiness, success, and endless
-                smiles.😊💕</div>
+            <img src="./images/tattoo4.jpeg" alt="Beach Day" class="memory-img">
+            <div class="memory-date">When in Bandi-Bandi phase</div>
+            <div class="memory-caption">yaha toh tera banda mar raha tha tujhpr bc ek percent dard nah hone dia tereko tattoo tak ka soch(thankful rah ki harshi tera banda tha)</div>
         </div>
         <div class="memory-card">
-            <img src="./d3.jpg" alt="Movie Night" class="memory-img">
-            <div class="memory-date">Pretty Soul</div>
-            <div class="memory-caption">Keep being the amazing person you are—you make every moment brighter.🌸💖</div>
+            <img src="./images/tattoo3.jpeg" alt="tattoo image" class="memory-img">
+
+            <div class="memory-date">third tattoo dosti phase</div>
+            <div class="memory-caption">cfaaaaaaa level-1 first attempt me toh yaha tattoo mandatory thaa first tattoo se relationship start hua tha toh lets start friendship with the third one you have every privilage this time</div>
         </div>
 
     </div>
 
     <section class="final-message">
         <h2>Thank You for the Memories</h2>
-        <p>Every laugh, every chat, and every moment we’ve shared has been truly special.💫<br>
-            I’m so grateful for the bond we have, and for the positivity you always bring into my life.<br>
-            On your birthday, I just wish for endless happiness, love, and success to come your way.🌸</p>
-        <p>You deserve all the joy in the world—keep shining and spreading your beautiful energy.✨</p>
-        <a href="#" class="goodbye-btn">Until We Meet Again 💝</a>
+        <p>Chal bc bhouth kardiye efforts(unlike you)<br>
+            Bc airport pr bhaith k yahi sab kar raha sundar sundar ladkia hai yaha teri tarah but ignore kar k ye kar raha<br>
+            chal ab ro rahi toh rona band karde n has toh is janam me nahi saki toh aaj kia hi hasni</p>
+        <a href="#" class="goodbye-btn">haan haan khatam hone ka hi wait kar me na honey du daba yaha.</a>
     </section>
+
+    <script>
+    (function() {
+      const editBtn = document.getElementById('editToggle');
+      const title = document.getElementById('title');
+      const subtitle = document.getElementById('subtitle');
+
+      function load() {
+        try {
+          const t = localStorage.getItem('welcome_title');
+          const s = localStorage.getItem('welcome_subtitle');
+          if (t) title.innerText = t;
+          if (s) subtitle.innerText = s;
+        } catch (e) { /* ignore */ }
+      }
+
+      function toggleEdit() {
+        const editing = title.contentEditable === 'true';
+        if (editing) {
+          title.contentEditable = 'false';
+          subtitle.contentEditable = 'false';
+          editBtn.textContent = 'Edit';
+          try {
+            localStorage.setItem('welcome_title', title.innerText);
+            localStorage.setItem('welcome_subtitle', subtitle.innerText);
+          } catch (e) { /* ignore */ }
+          title.classList.remove('editing'); subtitle.classList.remove('editing');
+        } else {
+          title.contentEditable = 'true';
+          subtitle.contentEditable = 'true';
+          editBtn.textContent = 'Save';
+          title.focus();
+          title.classList.add('editing'); subtitle.classList.add('editing');
+        }
+      }
+
+      if (editBtn) {
+        editBtn.addEventListener('click', toggleEdit);
+      }
+      load();
+    })();
+    </script>
 </body>
 
 </html>

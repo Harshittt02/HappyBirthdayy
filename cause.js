@@ -1,22 +1,22 @@
  // Reasons database
  const reasons = [
     { 
-        text: "You’re such a kind and wonderful person, and I feel lucky to share such a good bond with you. 💖", 
+        text: "1 2 3 march are the best day of my life not because me apni bandi k sath tha because i am with the one who genuinely understood me and taken stand for me at every point in my life.", 
         emoji: "🌟",
         gif: "gif1.gif"
     },
     { 
-        text: "May your day be filled with love, laughter, and endless joy. 🌸 ", 
+        text: "I am not sure ki tu mere next bday tak rukegi ya nahi but i will be there for you on your running 23 and current 22 for sure. Baby i am not moving on even if you gone gone gone (song aacha hai)", 
         emoji: "💗",
         gif: "gif2.gif"
     },
     { 
-        text: "Wishing you success, happiness, and everything your heart desires. ✨ ", 
+        text: "It used be us but now its you and me toh time lagega but we can be friends ig ik teri vibe todi boring hai but thik hai meri ex bhi boring hi thi toh i can manage it.Ex ko toh nahi kar paya but i will try to manage the dost.", 
         emoji: "💕",
         gif: "gif1.gif"
     },
     { 
-        text: "Stay the amazing girl you are—always spreading positivity around. Have the happiest year ahead! 🥳 ", 
+        text: "i know u admire me i bhi do ( tune bola isliye bolra ) or haa ye efforts dosti k liye hai not for my ex toh ud mat ek jhapad me back to basic ho jani jana fir rote rote riri(momos nahi milre ) k pass. Dress ka tu dekh ab me nahi hi bataunga puch riri the momo se hi. but uski pasasnd aachi hai bday me nice dikhri thi. dress nahi tu.", 
         emoji: "🌟",
         gif: "gif2.gif"
     }
